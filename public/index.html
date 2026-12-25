@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Pelacak tenggat hackathon, hibah bisnis, dan konferensi investor Indonesia 2026-2027.">
+<title>Lintasan — Pelacak Ajang &amp; Tenggat</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..800;1,14..32,400&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:ital,wght@1,400..600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Lewati ke daftar ajang</a>
+
+<!-- Icon sprite: 24x24 stroke grid, inherits currentColor -->
+<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.6v4.2M16 2.6v4.2"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="7.4" height="7.4" rx="1.6"/><rect x="13.4" y="3.2" width="7.4" height="7.4" rx="1.6"/><rect x="3.2" y="13.4" width="7.4" height="7.4" rx="1.6"/><rect x="13.4" y="13.4" width="7.4" height="7.4" rx="1.6"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8.5 6h12M8.5 12h12M8.5 18h12"/><path d="M3.6 6h.02M3.6 12h.02M3.6 18h.02" stroke-width="2.6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5.2v13.6M5.2 12h13.6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.4v11.4m0 0 4-4m-4 4-4-4"/><path d="M4.2 19.6h15.6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.2 6.2 17.8 17.8M17.8 6.2 6.2 17.8"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14.2 4h5.8v5.8"/><path d="M20 4 11 13"/><path d="M18 14.4v4.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 18.6V7.4A1.4 1.4 0 0 1 5.4 6h4.2"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M9.6 14.4a3.6 3.6 0 0 0 5.1 0l2.9-2.9a3.6 3.6 0 0 0-5.1-5.1l-1 1"/><path d="M14.4 9.6a3.6 3.6 0 0 0-5.1 0l-2.9 2.9a3.6 3.6 0 0 0 5.1 5.1l1-1"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.2s6.8-5.6 6.8-11A6.8 6.8 0 0 0 5.2 10.2c0 5.4 6.8 11 6.8 11Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M15.6 19.4v-1.6a3.4 3.4 0 0 0-3.4-3.4H7.4A3.4 3.4 0 0 0 4 17.8v1.6"/><circle cx="9.8" cy="8" r="3.4"/><path d="M20 19.4v-1.6a3.4 3.4 0 0 0-2.6-3.3M15.4 4.8a3.4 3.4 0 0 1 0 6.4"/></symbol>
+    <symbol id="i-money" viewBox="0 0 24 24"><rect x="2.6" y="5.8" width="18.8" height="12.4" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6.2 10.2v3.6M17.8 10.2v3.6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4.2 2.9 19.8h18.2L12 4.2Z"/><path d="M12 10.2v3.9"/><path d="M12 17.2h.02" stroke-width="2.4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5.2 12.6 4.6 4.6L18.8 7.2"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2.6" y="6" width="18.8" height="12" rx="2"/><path d="M6.4 9.6h.02M10 9.6h.02M13.6 9.6h.02M17.2 9.6h.02M6.4 14.4h11.2" stroke-width="1.8"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 12.6h4.6l1.6 2.8h5.6l1.6-2.8H21"/><path d="M5.4 4.8h13.2l2.4 7.8v5.2a1.6 1.6 0 0 1-1.6 1.6H4.6A1.6 1.6 0 0 1 3 17.8v-5.2L5.4 4.8Z"/></symbol>
+  </defs>
+</svg>
+
+<div class="shell">
+
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <div class="mast-brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <g fill="currentColor"><circle cx="10.5" cy="10.5" r="1.9"/><circle cx="16" cy="10.5" r="1.9"/><circle cx="21.5" cy="10.5" r="1.9"/><circle cx="10.5" cy="16" r="1.9"/><circle cx="16" cy="16" r="1.9"/><circle cx="10.5" cy="21.5" r="1.9"/></g>
+        <circle cx="21.5" cy="16" r="2.5" fill="var(--signal)"/>
+      </svg>
+      <div class="mast-words">
+        <h1>Lintasan</h1>
+        <p class="deck">Hackathon, hibah bisnis &amp; konferensi investor Indonesia, <span class="mono">2026&ndash;2027</span></p>
+      </div>
+    </div>
+
+    <div class="mast-actions">
+      <time class="mast-clock mono" id="clock"></time>
+      <button type="button" class="btn btn-ghost" id="btn-export">
+        <svg class="ico" aria-hidden="true"><use href="#i-download"/></svg>
+        <span>Ekspor <span class="mono">.ics</span></span>
+      </button>
+      <button type="button" class="btn btn-solid" id="btn-add">
+        <svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>
+        <span>Catat ajang</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- LEDE -->
+  <section class="lede" aria-labelledby="lede-label">
+    <div class="lede-primary">
+      <p class="micro" id="lede-label">Tenggat terdekat</p>
+      <div id="lede-body"><p class="lede-skeleton">&nbsp;</p></div>
+    </div>
+
+    <dl class="ledger">
+      <div class="ledger-row">
+        <dt>Masih dibuka</dt>
+        <dd><span class="fig mono" id="fig-open">0</span><span class="unit">ajang</span></dd>
+      </div>
+      <div class="ledger-row">
+        <dt>Tutup &le; 14 hari</dt>
+        <dd><span class="fig mono" id="fig-soon">0</span><span class="unit">ajang</span></dd>
+      </div>
+      <div class="ledger-row">
+        <dt>Hadiah terkonfirmasi</dt>
+        <dd><span class="fig mono" id="fig-prize">0</span><span class="unit" id="fig-prize-unit">rupiah</span></dd>
+      </div>
+      <div class="ledger-row">
+        <dt>Proyeksi belum resmi</dt>
+        <dd><span class="fig mono" id="fig-proj">0</span><span class="unit">ajang</span></dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- CONTROLS -->
+  <section class="controls" aria-label="Pencarian dan penyaring">
+    <div class="controls-top">
+      <div class="field">
+        <svg class="ico field-ico" aria-hidden="true"><use href="#i-search"/></svg>
+        <input type="search" id="search" class="field-input" autocomplete="off" spellcheck="false"
+               placeholder="Cari ajang, penyelenggara, tema..." aria-label="Cari ajang">
+        <kbd class="field-kbd mono">/</kbd>
+      </div>
+
+      <div class="segmented" role="tablist" aria-label="Tampilan">
+        <span class="seg-ink" id="seg-ink" aria-hidden="true"></span>
+        <button type="button" role="tab" class="seg is-on" data-view="agenda" aria-selected="true">
+          <svg class="ico" aria-hidden="true"><use href="#i-list"/></svg><span>Agenda</span>
+        </button>
+        <button type="button" role="tab" class="seg" data-view="calendar" aria-selected="false">
+          <svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg><span>Kalender</span>
+        </button>
+        <button type="button" role="tab" class="seg" data-view="cards" aria-selected="false">
+          <svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg><span>Kartu</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="controls-filters">
+      <div class="filter-row">
+        <span class="filter-label micro" id="lbl-status">Status</span>
+        <div class="chipset" id="status-filters" role="group" aria-labelledby="lbl-status"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label micro" id="lbl-cat">Kategori</span>
+        <div class="chipset" id="category-filters" role="group" aria-labelledby="lbl-cat"></div>
+      </div>
+    </div>
+
+    <p class="result-line">
+      <span id="result-count" aria-live="polite"></span>
+      <button type="button" class="link-reset" id="btn-reset" hidden>Atur ulang saringan</button>
+    </p>
+  </section>
+
+  <!-- VIEWS -->
+  <main id="main" class="stage">
+
+    <section id="view-agenda" class="view" aria-label="Agenda">
+      <div id="agenda-body"></div>
+    </section>
+
+    <section id="view-calendar" class="view" aria-label="Kalender" hidden>
+      <div class="cal-bar">
+        <h2 class="cal-title" id="cal-title">&nbsp;</h2>
+        <div class="cal-nav">
+          <button type="button" class="icon-btn" id="cal-prev" aria-label="Bulan sebelumnya"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button type="button" class="btn btn-ghost btn-sm" id="cal-today">Hari ini</button>
+          <button type="button" class="icon-btn" id="cal-next" aria-label="Bulan berikutnya"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div class="cal-dow" aria-hidden="true">
+        <span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+      <p class="cal-legend micro">
+        <span><i class="key key-deadline"></i>Tenggat daftar</span>
+        <span><i class="key key-run"></i>Mulai pelaksanaan</span>
+        <span><i class="key key-end"></i>Hari terakhir</span>
+        <span class="cal-hint">Klik tanggal kosong untuk mencatat ajang</span>
+      </p>
+    </section>
+
+    <section id="view-cards" class="view" aria-label="Kartu" hidden>
+      <div class="cards" id="cards-body"></div>
+    </section>
+
+  </main>
+
+  <!-- COLOPHON -->
+  <footer class="colophon">
+    <p class="mono health"><span class="dot" id="health-dot"></span><span id="health-text">memeriksa layanan...</span></p>
+    <p class="shortcuts mono">
+      <svg class="ico" aria-hidden="true"><use href="#i-keyboard"/></svg>
+      <kbd>/</kbd> cari <span class="sep">·</span> <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> tampilan <span class="sep">·</span> <kbd>N</kbd> catat <span class="sep">·</span> <kbd>Esc</kbd> tutup
+    </p>
+  </footer>
+
+</div>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<!-- SHEET: detail -->
+<div class="overlay" id="sheet-detail" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="detail-title" tabindex="-1">
+    <button type="button" class="sheet-close" data-close aria-label="Tutup"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div id="detail-body"></div>
+  </div>
+</div>
+
+<!-- SHEET: tambah -->
+<div class="overlay" id="sheet-add" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="add-title" tabindex="-1">
+    <button type="button" class="sheet-close" data-close aria-label="Tutup"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <p class="micro">Entri baru</p>
+    <h2 class="sheet-title" id="add-title">Catat ajang</h2>
+    <form id="form-add" novalidate>
+      <div class="fg">
+        <label class="lbl" for="f-title">Nama ajang <abbr title="wajib diisi">*</abbr></label>
+        <input class="inp" type="text" id="f-title" required placeholder="Hackathon Nasional AI 2027">
+        <p class="err" data-err-for="f-title" hidden></p>
+      </div>
+      <div class="fg">
+        <label class="lbl" for="f-org">Penyelenggara <abbr title="wajib diisi">*</abbr></label>
+        <input class="inp" type="text" id="f-org" required placeholder="Bank Mandiri &middot; Komdigi &middot; ITB">
+        <p class="err" data-err-for="f-org" hidden></p>
+      </div>
+      <div class="fg-pair">
+        <div class="fg">
+          <label class="lbl" for="f-cat">Kategori</label>
+          <select class="inp" id="f-cat">
+            <option value="hackathon">Hackathon &amp; tech</option>
+            <option value="business_tech">Bisnis &amp; hibah modal</option>
+            <option value="business_syariah">Syariah &amp; halal</option>
+            <option value="conference_summit">Konferensi &amp; investor</option>
+            <option value="talent_program">Talenta &amp; inkubasi</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label class="lbl" for="f-deadline">Tenggat daftar <abbr title="wajib diisi">*</abbr></label>
+          <input class="inp mono" type="date" id="f-deadline" required>
+          <p class="err" data-err-for="f-deadline" hidden></p>
+        </div>
+      </div>
+      <div class="fg">
+        <label class="lbl" for="f-prize">Hadiah / hibah</label>
+        <input class="inp" type="text" id="f-prize" placeholder="Rp 100 juta tunai + inkubasi">
+        <p class="hint">Tulis nominalnya agar ikut terhitung di ledger.</p>
+      </div>
+      <div class="fg">
+        <label class="lbl" for="f-theme">Tema / fokus</label>
+        <input class="inp" type="text" id="f-theme" placeholder="Artificial intelligence &amp; fintech">
+      </div>
+      <div class="fg">
+        <label class="lbl" for="f-web">Situs resmi</label>
+        <input class="inp mono" type="url" id="f-web" placeholder="https://">
+      </div>
+      <div class="form-foot">
+        <button type="button" class="btn btn-ghost" data-close>Batal</button>
+        <button type="submit" class="btn btn-solid" id="btn-save">Simpan ke lintasan</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
